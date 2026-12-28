@@ -78,6 +78,8 @@ jobs:
           file: ./Dockerfile
           platforms: linux/${{ matrix.arch }}
           push: true
+          provenance: false
+          sbom: false
           tags: |
             ${{ env.TAG_LATEST_0 }}
             ${{ env.TAG_VERSION_0 }}
